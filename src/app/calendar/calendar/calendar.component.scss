@@ -1,0 +1,37 @@
+.calendar {
+  width: 250px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #000;
+
+  .calendar-header {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #e8e4e4;
+  }
+
+  .calendar-row {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+  }
+
+  .calendar-cell {
+    padding: 8px 0;
+    color: #e8e4e4;
+  }
+
+  .headings {
+    // background: #f0f0f0;
+    font-weight: bold;
+  }
+
+  .outside {
+    color: #ccc;
+  }
+
+  .selected {
+    background: #A9A6A6;
+    color: #000;
+  }
+}

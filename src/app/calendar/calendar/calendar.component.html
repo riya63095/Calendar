@@ -1,0 +1,25 @@
+<div class="calendar">
+  <!-- Month + Year -->
+  <div class="calendar-header">
+    {{ monthName }} {{ year }}
+  </div>
+
+  <!-- Days of week headings -->
+  <div class="calendar-row headings">
+    <div class="calendar-cell" *ngFor="let day of dayHeadings">
+      {{ day }}
+    </div>
+  </div>
+
+  <!-- Date rows -->
+  <div class="calendar-row" *ngFor="let week of weeks">
+    <div
+      class="calendar-cell"
+      *ngFor="let cell of week"
+      [class.outside]="!cell.isCurrentMonth"
+      [class.selected]="cell.isSelected"
+    >
+      {{ cell.date?.getDate() || '' }}
+    </div>
+  </div>
+</div>
